@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="sans-serif">
+<rect width="800" height="420" fill="#070b14"/><text x="40" y="48" font-size="26" font-weight="bold" fill="#e8eef7">ARA 1020 — AQI by station</text>
+<text x="40" y="90" font-size="17" fill="#a9b7c9">Hillcrest</text><rect x="40" y="100" width="560" height="22" rx="11" fill="#ffffff22"/><rect x="40" y="100" width="442" height="22" rx="11" fill="#67e8f9"/><text x="620" y="118" font-size="22" font-weight="bold" fill="#67e8f9">158</text>
+<text x="40" y="166" font-size="17" fill="#a9b7c9">Portside</text><rect x="40" y="176" width="560" height="22" rx="11" fill="#ffffff22"/><rect x="40" y="176" width="442" height="22" rx="11" fill="#67e8f9"/><text x="620" y="194" font-size="22" font-weight="bold" fill="#67e8f9">158</text>
+<text x="40" y="242" font-size="17" fill="#a9b7c9">Downtown</text><rect x="40" y="252" width="560" height="22" rx="11" fill="#ffffff22"/><rect x="40" y="252" width="364" height="22" rx="11" fill="#67e8f9"/><text x="620" y="270" font-size="22" font-weight="bold" fill="#67e8f9">130</text>
+<text x="40" y="318" font-size="17" fill="#a9b7c9">Riverside</text><rect x="40" y="328" width="560" height="22" rx="11" fill="#ffffff22"/><rect x="40" y="328" width="201" height="22" rx="11" fill="#67e8f9"/><text x="620" y="346" font-size="22" font-weight="bold" fill="#67e8f9">72</text>
+</svg>

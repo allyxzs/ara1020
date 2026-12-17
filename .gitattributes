@@ -1,0 +1,6 @@
+*.go linguist-language=Go
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.md text
+*.gif binary
+*.png binary
